@@ -1,3 +1,16 @@
+## [2.1.3](https://github.com/DanySK/docker-makepkg/compare/2.1.2...2.1.3) (2026-12-03)
+
+### Dependency updates
+
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.158 ([#226](https://github.com/DanySK/docker-makepkg/issues/226)) ([a38868a](https://github.com/DanySK/docker-makepkg/commit/a38868a30b18b5f85baae521357c1abc1de42767))
+* **deps:** update node.js to 26.14 ([#229](https://github.com/DanySK/docker-makepkg/issues/229)) ([dbc1d97](https://github.com/DanySK/docker-makepkg/commit/dbc1d97777f7bed5dab6b070889100dfa7474bfb))
+* **deps:** update node.js to v26 ([#225](https://github.com/DanySK/docker-makepkg/issues/225)) ([83d3603](https://github.com/DanySK/docker-makepkg/commit/83d3603703989e4ee10ea9cb76931a00fbe2cdc0))
+* **deps:** update paru digest to f8bb12f ([ba85813](https://github.com/DanySK/docker-makepkg/commit/ba858139df3140cbae108827116c5916bb62a6ee))
+
+### Bug Fixes
+
+* shrink the image by cleaning up in the same layer that creates the files ([#231](https://github.com/DanySK/docker-makepkg/issues/231)) ([61718de](https://github.com/DanySK/docker-makepkg/commit/61718dec95f8e54e3d541c25a70c148989c02993))
+
 ## [2.1.2](https://github.com/DanySK/docker-makepkg/compare/2.1.1...2.1.2) (2026-10-22)
 
 ### Dependency updates
